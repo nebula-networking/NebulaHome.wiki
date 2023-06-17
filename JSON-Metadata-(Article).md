@@ -1,0 +1,1 @@
+A metadata.json file can exist at the root of any site, and will be able to specify its name and homepage path. It contains, for example, {title="Example",home="/index.nbls"}.
