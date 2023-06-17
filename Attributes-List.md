@@ -25,3 +25,6 @@ The _width_ attribute determines the width of an element. It is an **integer** v
 
 ### height=123
 The _height_ attribute determines the height of an element. It is an **integer** value.
+
+### curvature=123
+The _curvature_ attribute determines the curvature of a button. It is an **integer** value.
