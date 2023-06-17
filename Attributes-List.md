@@ -1,6 +1,6 @@
 ## Attributes List
-### text=""
-The _text_ attribute determines the text of an element. It is a **string** value.
+### content / text=""
+The _content_ attribute determines the text content of an element. It is a **string** value.
 
 ### href / link=""
 The _href_ attribute determines where the link goes to in an element. It is a **path** value.
